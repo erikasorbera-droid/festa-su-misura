@@ -1,0 +1,8 @@
+{
+  "name": "Remix Festa su Misura",
+  "description": "Boutique digitale dedicata alle artigiane per feste ed eventi per bambini a Roma: bomboniere, torte, allestimenti, animazione e laboratori.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
